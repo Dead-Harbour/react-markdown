@@ -1,10 +1,10 @@
 import { ContentDivider, ContentGroup, ContentList, ContentListItem, ContentTileGroup, ContentTileGroupProps, ContentTileProps } from '@dead-harbour/react-elements/containers';
 import { BlockContentType, isContentGroupSchema, isContentListSchema, isContentTileGroupSchema } from '../types';
 import { RenderContent } from './RenderContent';
-import type { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
 
-interface BlockContentProps extends HTMLElementProps {
+interface BlockContentProps extends HtmlElementProps<'div'> {
     blockContent: BlockContentType
 }
 

@@ -3,9 +3,9 @@ import { ContentLayoutSchema } from './types';
 import { getClassName } from '@dead-harbour/shipshape/props';
 import { SchemaRenderer } from './fragments/SchemaRenderer';
 import { useEffect, useRef, useState } from 'react';
-import type { HTML_DivProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 
-export interface ContentRendererProps extends HTML_DivProps {
+export interface ContentRendererProps extends HtmlElementProps<'div'> {
     defaultContent?: ContentLayoutSchema
     href: string
 }

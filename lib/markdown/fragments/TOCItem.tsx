@@ -1,7 +1,7 @@
-import type { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { HeadingNode } from './HeadingNode';
 
-interface TOCItemProps extends HTMLElementProps {
+interface TOCItemProps extends HtmlElementProps<'ul'> {
     heading: HeadingNode
 }
 

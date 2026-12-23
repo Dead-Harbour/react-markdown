@@ -1,6 +1,6 @@
 import { Button } from '@dead-harbour/react-elements/buttons';
 import { FileControls } from './header/FileControls';
-import { HTML_DivProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { useMarkdownContent } from '../MarkdownContentProvider';
 import { getClassName } from '@dead-harbour/shipshape/props';
 
@@ -12,7 +12,7 @@ export interface MarkdownFeatureFlags {
     renderToggle?: boolean
 }
 
-export interface MarkdownHeaderProps extends HTML_DivProps {
+export interface MarkdownHeaderProps extends HtmlElementProps<'div'> {
     features: MarkdownFeatureFlags
     reload?: () => Promise<void>
 }

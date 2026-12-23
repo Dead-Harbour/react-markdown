@@ -1,5 +1,4 @@
 import './styles/markdown-renderer.scss';
-import { HTML_DivProps } from '@dead-harbour/react-elements/types';
 import { Loading } from '@dead-harbour/react-elements/decorations';
 import { MarkdownBody } from './fragments/MarkdownBody';
 import { MarkdownFeatureFlags, MarkdownHeader } from './fragments/MarkdownHeader';
@@ -7,8 +6,9 @@ import { MarkdownFooter } from './fragments/MarkdownFooter';
 import { useEffect } from 'react';
 import { getClassName } from '@dead-harbour/shipshape/props';
 import { useMarkdownContent } from './MarkdownContentProvider';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 
-export interface MarkdownRendererProps extends HTML_DivProps {
+export interface MarkdownRendererProps extends HtmlElementProps<'div'> {
     features?: MarkdownFeatureFlags
     href?: string
 }

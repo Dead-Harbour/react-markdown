@@ -1,8 +1,11 @@
-import { isInterfaceTypeIterable } from '@dead-harbour/react-elements/types';
 import { process } from './helpers';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
 import type { ClassAttributes, HTMLAttributes, JSX, ReactNode } from 'react';
 import type { ExtraProps } from 'react-markdown';
+
+function isInterfaceTypeIterable<T = unknown>(i: T | Iterable<T>): i is Iterable<T> {
+    return i != null && typeof (i as Iterable<T>)[Symbol.iterator] === 'function';
+}
 
 type ElementProps<T extends HTMLElement> = ClassAttributes<T> & HTMLAttributes<T> & ExtraProps;
 

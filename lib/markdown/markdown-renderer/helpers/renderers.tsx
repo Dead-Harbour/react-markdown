@@ -1,5 +1,5 @@
 import { Components } from 'react-markdown';
-import { HTML_CodeProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { getClassName } from '@dead-harbour/shipshape/props';
 import { application } from './application';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
@@ -15,7 +15,7 @@ export const renderers: Components = {
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
     blockquote: ({ children, node, ...props }) => <blockquote className='f-body' {...props}>{children}</blockquote>,
     // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    code: ({ children, node, className, ...props }: HTML_CodeProps & { node?: unknown }) => {
+    code: ({ children, node, className, ...props }: HtmlElementProps<'code'> & { node?: unknown }) => {
         if (typeof children !== 'string')
             return <code className={getClassName('f-body', className)} {...props} />;
 

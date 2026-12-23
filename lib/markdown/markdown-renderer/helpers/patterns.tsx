@@ -1,4 +1,4 @@
-import { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { ReactNode } from 'react';
 import { TableOfContents } from '../../fragments/TableOfContents';
 
@@ -50,7 +50,7 @@ const SUBSCRIPT_PROCESS: Processor = {
 
 function getAppliedStyles(tag: string, value: ReactNode) {
     const tagArr = tag.split(/;/g);
-    const tags: HTMLElementProps = {};
+    const tags: HtmlElementProps<'div'> = {};
 
     tagArr.forEach((tagItem) => {
         const [tagKey, tagValue] = tagItem.split('=');

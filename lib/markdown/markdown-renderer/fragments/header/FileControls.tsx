@@ -1,10 +1,10 @@
 import { downloadContent, openInNewTab } from '@dead-harbour/react-elements/helpers';
 import { Glyph } from '@dead-harbour/react-elements/buttons';
-import { HTML_DivProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { MarkdownFeatureFlags } from '../MarkdownHeader';
 import { useMarkdownContent } from '../../MarkdownContentProvider';
 
-interface FileControlsProps extends HTML_DivProps {
+interface FileControlsProps extends HtmlElementProps<'div'> {
     features: MarkdownFeatureFlags
 }
 

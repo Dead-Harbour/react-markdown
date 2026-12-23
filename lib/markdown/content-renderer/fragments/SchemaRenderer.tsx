@@ -1,10 +1,10 @@
 import { ContentBlock } from '@dead-harbour/react-elements/containers';
 import { ContentLayoutSchema } from '../types';
-import type { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
 import { BlockContent } from './BlockContent';
 
-interface SchemaRendererProps extends HTMLElementProps {
+interface SchemaRendererProps extends HtmlElementProps<'div'> {
     schema: ContentLayoutSchema
 }
 

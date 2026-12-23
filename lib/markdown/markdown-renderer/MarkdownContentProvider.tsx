@@ -1,4 +1,4 @@
-import type { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { createContext, use, useMemo, useState, type Dispatch, type SetStateAction } from 'react';
 
 interface IMarkdownContentContext {
@@ -15,7 +15,7 @@ const MarkdownContentContext = createContext<IMarkdownContentContext>({
     showRaw: false
 });
 
-export function MarkdownContentProvider({ children }: Readonly<HTMLElementProps>) {
+export function MarkdownContentProvider({ children }: Readonly<HtmlElementProps<'div'>>) {
     const [content, setContent] = useState('');
     const [showRaw, setShowRaw] = useState(false);
 

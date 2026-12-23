@@ -1,7 +1,7 @@
-import { HTML_DivProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import type { MarkdownFeatureFlags } from './MarkdownHeader';
 
-export interface MarkdownFooterProps extends HTML_DivProps {
+export interface MarkdownFooterProps extends HtmlElementProps<'div'> {
     features?: MarkdownFeatureFlags
 }
 

@@ -1,9 +1,9 @@
 import { Content } from '@dead-harbour/react-elements/containers';
 import { ContentSchema, isContentImageSchema, isContentMarkdownSchema } from '../types';
-import type { HTMLElementProps } from '@dead-harbour/react-elements/types';
+import type { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { MarkdownRenderer } from '../../markdown-renderer/MarkdownRenderer';
 
-interface RenderContentProps extends HTMLElementProps {
+interface RenderContentProps extends HtmlElementProps<'div'> {
     schema: ContentSchema
 }
 

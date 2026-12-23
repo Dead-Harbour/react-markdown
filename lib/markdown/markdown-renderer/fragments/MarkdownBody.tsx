@@ -1,12 +1,12 @@
 import { getClassName } from '@dead-harbour/shipshape/props';
-import { HTML_DivProps } from '@dead-harbour/react-elements/types';
+import { HtmlElementProps } from '@dead-harbour/react-elements/types';
 import { renderers } from '../helpers/renderers';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
 import { useMarkdownContent } from '../MarkdownContentProvider';
 import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-type MarkdownBodyProps = HTML_DivProps
+type MarkdownBodyProps = HtmlElementProps<'div'>
 
 export function MarkdownBody(
     {
