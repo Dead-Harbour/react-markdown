@@ -6,7 +6,7 @@
     "name": "@dead-harbour/react-markdown",
     "packageManager": "yarn@4.19.0",
     "type": "module",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "files": [
         "dist"
     ],
