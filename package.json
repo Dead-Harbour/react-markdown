@@ -6,7 +6,7 @@
     "name": "@dead-harbour/react-markdown",
     "packageManager": "yarn@4.19.0",
     "type": "module",
-    "version": "1.0.2",
+    "version": "1.0.1",
     "files": [
         "dist"
     ],
@@ -25,7 +25,7 @@
         "sass": "^2.3.0"
     },
     "devDependencies": {
-        "@dead-harbour/react-editors": "^1.0.0",
+        "@dead-harbour/react-editors": "^1.0.1",
         "@dead-harbour/react-elements": "^1.0.4",
         "@dead-harbour/scss-rigging": "^1.0.10",
         "@types/node": "^26.6.12",

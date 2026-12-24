@@ -25,8 +25,25 @@ tasks:
                   echo "Pushed tag {{.TAG}} to remote repository"
                 fi
 
+    delete-tag:
+        desc: Delete the git tag that matches the package.json version
+        vars:
+            PACKAGE_VERSION:
+                sh: node -e "const pkg=require('./package.json'); process.stdout.write(pkg.version)"
+            TAG: v{{.PACKAGE_VERSION}}
+        cmds:
+            - |
+                if git rev-parse -q --verify "refs/tags/{{.TAG}}" >/dev/null 2>&1; then
+                  git tag -d "{{.TAG}}"
+                  echo "Deleted local tag {{.TAG}}"
+                  git push origin --delete "{{.TAG}}" || echo "Tag {{.TAG}} not found on remote"
+                else
+                  echo "Tag {{.TAG}} does not exist locally"
+                fi
+
     deps:main:
         desc: Upgrade all dependencies to their latest versions
+        silent: true
         cmds:
             - |
                 if ! command -v jq >/dev/null 2>&1; then
@@ -51,6 +68,7 @@ tasks:
 
     deps:dev:
         desc: Upgrade all dev dependencies to their latest versions
+        silent: true
         cmds:
             - |
                 if ! command -v jq >/dev/null 2>&1; then
@@ -75,6 +93,7 @@ tasks:
 
     deps:
         cmds:
+            - yarn set version stable
             - rm yarn.lock || true
             - task: deps:main
             - task: deps:dev
